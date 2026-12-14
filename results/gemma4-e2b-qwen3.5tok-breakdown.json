@@ -1,0 +1,37 @@
+{
+  "news/exact": {
+    "share_of_tokens": 0.9635125273656044,
+    "bits_per_token": 9.425310741377961,
+    "share_of_loss": 0.9501307811329571
+  },
+  "news/multi": {
+    "share_of_tokens": 0.03648747263439552,
+    "bits_per_token": 13.063466570365582,
+    "share_of_loss": 0.049869218867042944
+  },
+  "python/exact": {
+    "share_of_tokens": 0.9342971657600916,
+    "bits_per_token": 6.879227709602484,
+    "share_of_loss": 0.8826372976431628
+  },
+  "python/multi": {
+    "share_of_tokens": 0.06570283423990839,
+    "bits_per_token": 13.007338363826216,
+    "share_of_loss": 0.11736270235683711
+  },
+  "wikitext/bytes": {
+    "share_of_tokens": 0.0015120423371854411,
+    "bits_per_token": 26.814698005812122,
+    "share_of_loss": 0.005065838947458723
+  },
+  "wikitext/exact": {
+    "share_of_tokens": 0.9883356733988552,
+    "bits_per_token": 7.946832930851316,
+    "share_of_loss": 0.98132546984897
+  },
+  "wikitext/multi": {
+    "share_of_tokens": 0.01015228426395939,
+    "bits_per_token": 10.72847696796058,
+    "share_of_loss": 0.01360869120357124
+  }
+}

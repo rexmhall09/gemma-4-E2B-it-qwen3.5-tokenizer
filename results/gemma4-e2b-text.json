@@ -1,0 +1,30 @@
+{
+  "model": "models/gemma4-e2b-text",
+  "params_B": 4.628569344,
+  "wikitext": {
+    "bits_per_byte": 1.89790734678919,
+    "tokens": 17847,
+    "bytes": 72175,
+    "ppl_per_token": 204.40993349106367
+  },
+  "python": {
+    "bits_per_byte": 1.212043004496537,
+    "tokens": 7238,
+    "bytes": 24000,
+    "ppl_per_token": 16.211349836962814
+  },
+  "news": {
+    "bits_per_byte": 1.8863525991212655,
+    "tokens": 8240,
+    "bytes": 36000,
+    "ppl_per_token": 302.6163878224924
+  },
+  "eval_seconds": 243.5853111743927,
+  "chat": {
+    "What is the capital of France? Answer in one sentence.": "The capital of France is Paris.",
+    "Write a Python function that returns the n-th Fibonacci number.": "Here are a few ways to write a Python function to return the $n$-th Fibonacci number, ranging from the simplest (recursive, but inefficient) to the most efficient (iterative or using matrix exponentiation).\n\n### 1. Iterative Approach (Recommended for general use)\n\nThis is the most efficient and memory-friendly approach for calculating Fibonacci numbers up to a reasonable $n$. It",
+    "Explain why the sky is blue in two sentences.": "The sky appears blue because of a phenomenon called Rayleigh scattering, where shorter wavelengths of sunlight (blue and violet) are scattered more effectively by the Earth's atmosphere than longer wavelengths (like red and orange). This scattered blue light reaches our eyes from all directions, making the sky appear blue.",
+    "Translate to Spanish: The weather is beautiful today.": "There are a couple of very natural ways to translate \"The weather is beautiful today\" to Spanish, depending on the nuance you want:\n\n**Most common and direct:**\n\n* **El clima está hermoso hoy.** (This is a very standard and accurate translation.)\n\n**Other good options:**\n\n* **Hace un tiempo hermoso hoy.** (This focuses more on the *feeling* or the *",
+    "What is 17 * 23? Show your work briefly.": "Here are a couple of ways to calculate $17 \\times 23$:\n\n**Method 1: Standard Multiplication**\n\n```\n   23\n x 17\n ----\n  161  (7 * 23)\n+ 230  (10 * 23)\n----\n  391\n```\n\n**Method"
+  }
+}

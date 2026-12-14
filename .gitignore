@@ -1,0 +1,9 @@
+models/
+.venv/
+__pycache__/
+*.safetensors
+.env
+.env.*
+*.jsonl
+.claude/settings.local.json
+runs/

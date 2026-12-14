@@ -1,0 +1,19 @@
+[project]
+name = "gemma-qwen-tokenizer"
+version = "0.1.0"
+description = "Gemma 4 E2B with the Qwen3.5 tokenizer: a tokenizer-swap experiment"
+readme = "README.md"
+authors = [
+    { name = "rexmhall09", email = "70306565+rexmhall09@users.noreply.github.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate>=1.16.0",
+    "datasets>=5.2.0",
+    "huggingface-hub>=2.7.0",
+    "numpy>=2.5.5",
+    "safetensors>=0.8.0",
+    "sentencepiece>=0.2.3",
+    "torch>=2.15.0",
+    "transformers>=5.27.1",
+]

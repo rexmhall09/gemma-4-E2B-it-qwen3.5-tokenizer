@@ -1,0 +1,30 @@
+{
+  "model": "models/gemma4-e2b-qwen3.5tok",
+  "params_B": 4.861968384,
+  "wikitext": {
+    "bits_per_byte": 2.043872574662163,
+    "tokens": 18047,
+    "bytes": 72175,
+    "ppl_per_token": 288.818233204195
+  },
+  "python": {
+    "bits_per_byte": 2.1197004991854844,
+    "tokens": 6986,
+    "bytes": 24000,
+    "ppl_per_token": 155.64428413942014
+  },
+  "news": {
+    "bits_per_byte": 2.182849363490038,
+    "tokens": 8222,
+    "bytes": 36000,
+    "ppl_per_token": 753.570547609466
+  },
+  "eval_seconds": 198.3898012638092,
+  "chat": {
+    "What is the capital of France? Answer in one sentence.": "The capital of France is Paris.",
+    "Write a Python function that returns the n-th Fibonacci number.": "Here are a few ways to write a Python function to return the $n^{th}$ Fibonacci number, ranging from the simplest (recursive) to the most efficient (iterative and memoized).\n\n### 1. Iterative Approach (Most Efficient for General Use)\n\nThe iterative approach is generally the best choice because it has a time complexity of $O(n)$ and a space complexity of",
+    "Explain why the sky is blue in two sentences.": "The sky appears blue because of a phenomenon called **Rayleigh scattering**, where shorter wavelengths of sunlight (blue and violet) are scattered more effectively by the Earth's atmosphere than longer wavelengths (like red). This scattered blue light reaches our eyes from all directions, making the sky appear blue.",
+    "Translate to Spanish: The weather is beautiful today.": "There are a couple of very natural ways to translate \"The weather is beautiful today\" to Spanish, depending on the desired emphasis:\n\n**Most common and natural:**\n\n* **El clima está hermoso hoy.** (This is a very direct and widely understood translation.)\n* **El tiempo está hermoso hoy.** (Also very common, using \"el tiempo\" for weather.)\n\n**Slightly",
+    "What is 17 * 23? Show your work briefly.": "Here are a couple of ways to calculate $17 \\times 23$:\n\n**Method 1: Standard multiplication**\n\n```\n   23\n x 17\n ----\n  161  (7 * 23)\n+ 230  (10 * 23)\n----\n  391\n```\n\n**Method"
+  }
+}
